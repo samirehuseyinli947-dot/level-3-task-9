@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int x;
+    cout << "ədəd daxil edin:";
+    cin >> x;
+    int sum=0;
+    for(int i=2;i<x;++i){
+        if (x%i==0)
+           sum=sum+1;
+    }
+    if (sum>0)
+    cout << "sadə ədəd deyil";
+    else
+    cout << "sadə ədəddir";
+return 0;
+}
